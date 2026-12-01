@@ -1,8 +1,13 @@
 # Changelog
 
+## 5.0
+
+-   **BREAK**: Require latest `wcmatch` which will now treat Windows Junctions the same as symlinks, in addition to
+    other bug fixes as well.
+
 ## 4.27.1
 
--  **FIX**: Require latest `bracex`, `wcmatch`, and `backrefs` for recent bug fixes.
+-   **FIX**: Require latest `bracex`, `wcmatch`, and `backrefs` for recent bug fixes.
 
 ## 4.27
 
