@@ -1,4 +1,4 @@
 chardet>=7.7.0
-backrefs>=8.3.1
-bracex>=3.2.4
-wcmatch>=13.0,<14.0
+backrefs>=8.3.2
+bracex>=3.3
+wcmatch>=13.0.1<14.0
